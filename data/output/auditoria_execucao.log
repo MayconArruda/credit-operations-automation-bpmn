@@ -1,0 +1,4 @@
+2026-12-04 01:03:54,869 | INFO | Iniciando lote de formalização. Arquivos encontrados: 3
+2026-12-04 01:03:54,876 | INFO | Operação OP-2026-8841 processada | Status: APTO_ANALISE_HUMANA | Prioridade: NORMAL (Pronto para Formalização)
+2026-12-04 01:03:54,876 | INFO | Operação OP-2026-8842 processada | Status: COM_PENDENCIA | Prioridade: MÉDIA (Ação Corretiva)
+2026-12-04 01:03:54,876 | INFO | Operação OP-2026-8843 processada | Status: COM_PENDENCIA | Prioridade: ALTA (SLA Crítico / Alto Valor)

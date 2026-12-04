@@ -1,0 +1,4 @@
+id_operacao;modalidade;data_entrada;status_triagem;prioridade_fila;qtd_pendencias;detalhe_pendencias
+OP-2026-8841;FINAME_BNDES;2026-12-03;APTO_ANALISE_HUMANA;NORMAL (Pronto para Formalização);0;Nenhuma
+OP-2026-8842;CDC_FROTA;2026-12-02;COM_PENDENCIA;MÉDIA (Ação Corretiva);2;CNH do representante pendente ou ilegível | Pendência integração Detran: AGUARDANDO_RETORNO
+OP-2026-8843;FINAME_BNDES;2026-11-28;COM_PENDENCIA;ALTA (SLA Crítico / Alto Valor);1;Chassi ausente ou fora do padrão de 17 dígitos

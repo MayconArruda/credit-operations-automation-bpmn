@@ -1,0 +1,31 @@
+[
+  {
+    "id_operacao": "OP-2026-8841",
+    "status": "APTO_ANALISE_HUMANA",
+    "prioridade": "NORMAL (Pronto para Formalização)",
+    "pendencias_detectadas": [],
+    "contexto_anonimizado_lgpd": "ID_OPERACAO: OP-2026-8841\nDATA_ENTRADA: 2026-12-03\nCLIENTE: Transportadora Horizonte Ltda\nCNPJ: **.***.***/****-XX\nREPRESENTANTE_CPF: ***.***.***-XX\nMODALIDADE: FINAME_BNDES\nVALOR_FINANCIADO: 850000.00\nCHASSI_VEICULO: 9BV2S45A0RE123456\nDOC_CNH_REPRESENTANTE: ANEXADO\nDOC_NOTA_FISCAL: ANEXADO\nGARANTIA_DETRAN_ALIENACAO: VALIDADA",
+    "prompt_sugerido_assistente": "Analise a operação OP-2026-8841 (FINAME_BNDES). Pendências identificadas pelo motor de regras: Nenhuma. Gere um parecer objetivo para o analista de formalização sem expor dados pessoais."
+  },
+  {
+    "id_operacao": "OP-2026-8842",
+    "status": "COM_PENDENCIA",
+    "prioridade": "MÉDIA (Ação Corretiva)",
+    "pendencias_detectadas": [
+      "CNH do representante pendente ou ilegível",
+      "Pendência integração Detran: AGUARDANDO_RETORNO"
+    ],
+    "contexto_anonimizado_lgpd": "ID_OPERACAO: OP-2026-8842\nDATA_ENTRADA: 2026-12-02\nCLIENTE: Logistica Sul Express S.A.\nCNPJ: **.***.***/****-XX\nREPRESENTANTE_CPF: ***.***.***-XX\nMODALIDADE: CDC_FROTA\nVALOR_FINANCIADO: 420000.00\nCHASSI_VEICULO: 9BV2S45A0RE654321\nDOC_CNH_REPRESENTANTE: PENDENTE\nDOC_NOTA_FISCAL: ANEXADO\nGARANTIA_DETRAN_ALIENACAO: AGUARDANDO_RETORNO",
+    "prompt_sugerido_assistente": "Analise a operação OP-2026-8842 (CDC_FROTA). Pendências identificadas pelo motor de regras: ['CNH do representante pendente ou ilegível', 'Pendência integração Detran: AGUARDANDO_RETORNO']. Gere um parecer objetivo para o analista de formalização sem expor dados pessoais."
+  },
+  {
+    "id_operacao": "OP-2026-8843",
+    "status": "COM_PENDENCIA",
+    "prioridade": "ALTA (SLA Crítico / Alto Valor)",
+    "pendencias_detectadas": [
+      "Chassi ausente ou fora do padrão de 17 dígitos"
+    ],
+    "contexto_anonimizado_lgpd": "ID_OPERACAO: OP-2026-8843\nDATA_ENTRADA: 2026-11-28\nCLIENTE: AgroCargas Parana Ltda\nCNPJ: **.***.***/****-XX\nREPRESENTANTE_CPF: ***.***.***-XX\nMODALIDADE: FINAME_BNDES\nVALOR_FINANCIADO: 1250000.00\nCHASSI_VEICULO: \nDOC_CNH_REPRESENTANTE: ANEXADO\nDOC_NOTA_FISCAL: ANEXADO\nGARANTIA_DETRAN_ALIENACAO: VALIDADA",
+    "prompt_sugerido_assistente": "Analise a operação OP-2026-8843 (FINAME_BNDES). Pendências identificadas pelo motor de regras: ['Chassi ausente ou fora do padrão de 17 dígitos']. Gere um parecer objetivo para o analista de formalização sem expor dados pessoais."
+  }
+]

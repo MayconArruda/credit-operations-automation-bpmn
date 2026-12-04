@@ -1,0 +1,2 @@
+# Projeto construído utilizando exclusivamente a biblioteca padrão do Python 3.10+
+# Nenhuma dependência externa necessária para execução do motor de regras e anonimização LGPD.
